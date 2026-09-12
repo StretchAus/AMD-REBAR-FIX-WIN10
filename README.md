@@ -70,6 +70,7 @@ shell:AppsFolder
 
 4. Create text file named asdf. Paste the following:
 
+```batch
 @echo off
 :: Launch the shortcut silently
 start "" "C:\Program Files\MCT2\MoreClockTool.lnk"
@@ -77,6 +78,7 @@ start "" "C:\Program Files\MCT2\MoreClockTool.lnk"
 timeout /t 1 /nobreak >nul
 :: Force minimize using PowerShell (most reliable for UWP)
 powershell -Command "Add-Type -AssemblyName UIAutomationClient; Add-Type -AssemblyName PresentationCore; $proc = Get-Process | Where-Object { $_.MainWindowTitle -like '*Clock*' -or $_.ProcessName -like '*Hellm*' }; if($proc) { $hwnd = $proc.MainWindowHandle; if($hwnd -ne [IntPtr]::Zero) { $ae = [System.Windows.Automation.AutomationElement]::FromHandle($hwnd); $wp = $ae.GetCurrentPattern([System.Windows.Automation.WindowPattern]::Pattern); $wp.SetWindowVisualState([System.Windows.Automation.WindowVisualState]::Minimized) } }"
+```
 
 5. SAVE-AS - select all files from drop down - name it= MCT2 -minimised.bat
 
