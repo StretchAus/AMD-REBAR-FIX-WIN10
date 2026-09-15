@@ -32,7 +32,7 @@ THIS SCRIPT IS TARGETED AT AMD GPUS ON WINDOWS 10 BUT ALSO INSTALLS SOME NON-GPU
 
 - Hardware Scheduling Enforcer: Forces Windows Graphics Drivers into mode 2 (HwSchMode=2). This completely offloads thread allocation queues from your CPU and hands frame scheduling straight to the dedicated hardware processor on your graphics card for maximum performance.
 
-### Multi-Plane Overlay (MPO) Annihilation
+### Multi-Plane Overlay (MPO) Removal
 
 - DWM Overlay Test Override: Injects OverlayTestMode=5 into the Desktop Window Manager to completely blow Windows Multi-Plane Overlay scaling out of existence. This is the ultimate, definitive fix for desktop flickering, Chromium browser stuttering, and Discord hardware-acceleration lag.
 
