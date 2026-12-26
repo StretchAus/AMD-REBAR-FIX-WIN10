@@ -1,7 +1,3 @@
-# AMD-REBAR-FIX-WIN10
-
-AMD's new drivers cut Windows 10 ReBAR by decoupling system-level amdkmpfd files to fix install bugs, ditching optimizations for an aging OS. It's incredibly insulting to be forced onto a worse gaming experience or pushed toward Windows 11 bloatware just for artificial feature locking. Total dick move to hardware owners who have a preference. So here's my fix, this works with full AMD Adrenaline Installs! I personally use this with Hellm's MoreClockTool2 and amd driver only install without adrenaline for a full feature bloatless software but you will have to force it to startup with windows (details at bottom use at your own risk!)
-
 # AMD ReBAR Fix for Windows 10 x64
 
 Extract the entire ZIP and double-click **amd-win10-rebar-fix-run-as-admin.bat**. Keep Setup.ps1 and Driver beside it. Choose **1** for both parts. Approve elevation when prompted.
@@ -30,4 +26,4 @@ If installation stops, check System Protection and Windows/INF/setupapi.dev.log.
 
 ## Scope
 
-Bundle with AMD filter 25.10.0.0001 from Adrenalin 26.3.1. Targets Windows 10 x64 builds 19041-19045 with a single supported AMD RX adapter and a matching stock PCI root. An unsupported configuration is skipped. This does not update Radeon graphics software or modify games. Fresh installation has not been hardware-tested.
+Personal-use bundle with AMD filter 25.10.0.0001 from Adrenalin 26.3.1. Targets Windows 10 x64 builds 19041-19045 with a single supported AMD RX adapter and a matching stock PCI root. An unsupported configuration is skipped. This does not update Radeon graphics software or modify games. Fresh installation has not been hardware-tested.
